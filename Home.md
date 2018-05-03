@@ -1,0 +1,47 @@
+Welcome to the MA16FitnessApp wiki!
+
+Arkadiusz Mamala G00349088 -- fitness application
+MA16Fitness
+consists of 4 pages
+
+home page
+exerercise page 
+running page 
+*********
+PLUGIN USED --
+flashlight 
+calendar- ionic 2
+splashscreen
+ 
+api used--
+***********
+in ********* page 
+
+my app has 5 images 
+4 exercise 
+1 background 
+
+in my home page there is a calendar in which you can 
+add events to by clicking top left corner and picking your 
+date and time
+there is a toggle menu where you can navigate between the different pages 
+in that page i have the background set to an image 
+and there is a welcome message at the top
+
+exercise page 
+my exercise page is a page where you learn how to do 
+the basic exercises i have achieved this by creating 
+cards with pictures in them with explanations on how 
+to do them exercise.
+  
+Running Page 
+my running page consists of the flashlight plugin  where the
+user can turn off or turn on the flashlight if in case they
+are running in the dark its a safety measure 
+then i have under that goals for the week bassicaly what you 
+should be able to during a week 
+and then i have input boxes where the user enters how they did
+that week and that data is saved and then put out on to the bottom of that page
+
+************   
+api
