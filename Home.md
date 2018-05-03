@@ -7,7 +7,7 @@ consists of 4 pages
 home page
 exerercise page 
 running page 
-*********
+movieApi 
 PLUGIN USED --
 flashlight 
 calendar- ionic 2
@@ -43,5 +43,8 @@ should be able to during a week
 and then i have input boxes where the user enters how they did
 that week and that data is saved and then put out on to the bottom of that page
 
-************   
-api
+location page -- movie page
+used movie api where it outputs the movies that have to do with
+sports for motivational.
+where i created a provider which reads in api and connects to 
+the page to output the data  
