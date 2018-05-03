@@ -14,10 +14,14 @@ calendar- ionic 2
 splashscreen
  
 api used--
-***********
-in ********* page 
+sports movie api
 
-my app has 5 images 
+in locations page
+at the start i was going to use location api but couldnt get that working in
+time so i had to use what i knew so i uses sports movies api 
+
+my app has 13 images 
+8 images of app for WIKI 
 4 exercise 
 1 background 
 
